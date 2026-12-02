@@ -5,13 +5,13 @@ class SessionService {
   SessionService({
     required this._authRepository,
     required this._secureStorage,
-    this.inactivityTimeout = const Duration(minutes: 30),
+    this.inactivityTimeout,
   });
 
   final AuthRepository _authRepository;
   final SecureSessionStorage _secureStorage;
 
-  final Duration inactivityTimeout;
+  final Duration? inactivityTimeout;
 
   Future<AuthResult> login({
     required String loginId,

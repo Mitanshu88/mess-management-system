@@ -11,6 +11,11 @@ class PasswordService {
     final result = await PasswordGuard.hash(
       password: password,
       algorithm: PasswordAlgorithm.argon2id,
+      config: const Argon2Config(
+        memory: 16384,
+        iterations: 2,
+        parallelism: 1,
+      ),
     );
 
     return result.hash;

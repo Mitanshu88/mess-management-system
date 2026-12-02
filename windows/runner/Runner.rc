@@ -90,12 +90,12 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.armess" "\0"
-            VALUE "FileDescription", "armess_app" "\0"
+            VALUE "FileDescription", "MESS" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "armess_app" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2026 com.armess. All rights reserved." "\0"
             VALUE "OriginalFilename", "armess_app.exe" "\0"
-            VALUE "ProductName", "armess_app" "\0"
+            VALUE "ProductName", "MESS" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

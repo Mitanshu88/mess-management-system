@@ -1,33 +1,33 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import 'core/database/database_verification_screen.dart';
+import 'core/routing/app_router.dart';
+import 'core/theme/app_theme.dart';
+import 'features/backup/presentation/backup_providers.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
 
   runApp(
     const ProviderScope(
-      child: MyApp(),
+      child: ArmessApp(),
     ),
   );
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class ArmessApp extends ConsumerWidget {
+  const ArmessApp({super.key});
 
   @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'ARMESS',
+  Widget build(BuildContext context, WidgetRef ref) {
+    final router = ref.watch(goRouterProvider);
+    ref.watch(scheduledBackupRunnerProvider);
+
+    return MaterialApp.router(
+      title: 'MESS',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(
-          seedColor: Colors.blueGrey,
-        ),
-        useMaterial3: true,
-      ),
-      home: const DatabaseVerificationScreen(),
+      theme: AppTheme.light(),
+      routerConfig: router,
     );
   }
 }

@@ -14,7 +14,7 @@ class DatabaseVerificationScreen extends ConsumerWidget {
     ).get();
 
     debugPrint(
-      'ARMESS ACTIVE DATABASE: '
+      'MESS ACTIVE DATABASE: '
           '${databaseInfo.map((row) => row.data).toList()}',
     );
 
@@ -33,7 +33,7 @@ class DatabaseVerificationScreen extends ConsumerWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('ARMESS Database Verification'),
+        title: const Text('MESS Database Verification'),
       ),
       body: databaseState.when(
         loading: () => const Center(

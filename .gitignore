@@ -46,3 +46,12 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Databases, backups, and sensitive local files
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.bak
+*.enc
+*.key
